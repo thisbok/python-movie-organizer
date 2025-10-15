@@ -1,0 +1,23 @@
+{
+  "page": 0,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/gT7MXlPs7ohpdefR5cdgdPx1zsf.jpg",
+      "genre_ids": [35, 18],
+      "id": 1306816,
+      "original_language": "ko",
+      "original_title": "좀비딸",
+      "overview": "댄스 열정을 불태우는 사춘기 딸 수아와 함께 티격태격 일상을 보내는 맹수 전문 사육사 정환. 어느 날 전 세계를 강타한 좀비 바이러스에 감염된 딸 수아를 지키기 위해 정환은 어머니 밤순이 사는 바닷가 마을 은봉리로 수아와 함께 향한다. 감염자를 색출해 내려는 사회 분위기 속에서 수아가 어렴풋이 사람 말을 알아듣고, 평소 좋아하던 춤과 할머니 밤순의 따끔한 효자손 맛에 반응하는 모습을 발견한다. 절대 수아를 포기할 수 없는 정환은 호랑이 사육사의 오랜 경험을 살려 좀비딸 트레이닝에 돌입하는데...",
+      "popularity": 17.1038,
+      "poster_path": "/y0rkgMCPGx3NUtkFp2DPEXcNv1F.jpg",
+      "release_date": "2025-07-30",
+      "title": "좀비딸",
+      "video": false,
+      "vote_average": 6.923,
+      "vote_count": 13
+    }
+  ],
+  "total_pages": 1,
+  "total_results": 1
+}

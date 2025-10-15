@@ -1,0 +1,425 @@
+{
+  "adult": false,
+  "backdrop_path": "/gT7MXlPs7ohpdefR5cdgdPx1zsf.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    { "id": 35, "name": "코미디" },
+    { "id": 18, "name": "드라마" }
+  ],
+  "homepage": "",
+  "id": 1306816,
+  "imdb_id": "tt36553678",
+  "origin_country": ["KR"],
+  "original_language": "ko",
+  "original_title": "좀비딸",
+  "overview": "댄스 열정을 불태우는 사춘기 딸 수아와 함께 티격태격 일상을 보내는 맹수 전문 사육사 정환. 어느 날 전 세계를 강타한 좀비 바이러스에 감염된 딸 수아를 지키기 위해 정환은 어머니 밤순이 사는 바닷가 마을 은봉리로 수아와 함께 향한다. 감염자를 색출해 내려는 사회 분위기 속에서 수아가 어렴풋이 사람 말을 알아듣고, 평소 좋아하던 춤과 할머니 밤순의 따끔한 효자손 맛에 반응하는 모습을 발견한다. 절대 수아를 포기할 수 없는 정환은 호랑이 사육사의 오랜 경험을 살려 좀비딸 트레이닝에 돌입하는데...",
+  "popularity": 17.1038,
+  "poster_path": "/y0rkgMCPGx3NUtkFp2DPEXcNv1F.jpg",
+  "production_companies": [
+    {
+      "id": 119174,
+      "logo_path": "/hLiXjOBvOlEA0IdTveoR7MsZwbj.png",
+      "name": "Studio N",
+      "origin_country": "KR"
+    }
+  ],
+  "production_countries": [{ "iso_3166_1": "KR", "name": "South Korea" }],
+  "release_date": "2025-07-30",
+  "revenue": 0,
+  "runtime": 114,
+  "spoken_languages": [
+    { "english_name": "Korean", "iso_639_1": "ko", "name": "한국어/조선말" }
+  ],
+  "status": "Released",
+  "tagline": "우리 애는 안 물어요",
+  "title": "좀비딸",
+  "video": false,
+  "vote_average": 6.923,
+  "vote_count": 13,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1223316,
+        "known_for_department": "Acting",
+        "name": "조정석",
+        "original_name": "조정석",
+        "popularity": 1.0898,
+        "profile_path": "/pVZHsNj31fNMyWixqg26TA9HjU1.jpg",
+        "cast_id": 1,
+        "character": "Lee Jung-hwan",
+        "credit_id": "66739a5a3b91abaf60cef5cd",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1572354,
+        "known_for_department": "Acting",
+        "name": "이정은",
+        "original_name": "이정은",
+        "popularity": 0.9239,
+        "profile_path": "/4r3K47UpSmzZ5t9cyTRRqRl9rdz.jpg",
+        "cast_id": 2,
+        "character": "Kim Bam-soon",
+        "credit_id": "66739a66ab719201b74eaac7",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 556435,
+        "known_for_department": "Acting",
+        "name": "조여정",
+        "original_name": "조여정",
+        "popularity": 2.7869,
+        "profile_path": "/5MgWM8pkUiYkj9MEaEpO0Ir1FD9.jpg",
+        "cast_id": 4,
+        "character": "Shin Yeon-hwa",
+        "credit_id": "668cb91f70a37e6595c4118a",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 560081,
+        "known_for_department": "Acting",
+        "name": "윤경호",
+        "original_name": "윤경호",
+        "popularity": 0.5951,
+        "profile_path": "/217cVZqyvJypi4OR1uvxoaJxvLm.jpg",
+        "cast_id": 5,
+        "character": "Cho Dong-bae",
+        "credit_id": "668cb92baa47721bcdf35cd6",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2151474,
+        "known_for_department": "Acting",
+        "name": "최유리",
+        "original_name": "최유리",
+        "popularity": 0.5425,
+        "profile_path": "/dUp7EAnZzKVX6JSMbLQgpeD9r9W.jpg",
+        "cast_id": 3,
+        "character": "Lee Soo-ah",
+        "credit_id": "66739a7e20f4f667b37497ec",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5614216,
+        "known_for_department": "Acting",
+        "name": "금동이",
+        "original_name": "금동이",
+        "popularity": 0.1415,
+        "profile_path": "/amjD8hZH1h8JyJpEqEa73sbGVUW.jpg",
+        "cast_id": 8,
+        "character": "Meowmeow",
+        "credit_id": "68960fda99a069b6c907cab0",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 560065,
+        "known_for_department": "Acting",
+        "name": "김병춘",
+        "original_name": "김병춘",
+        "popularity": 0.4952,
+        "profile_path": "/bxinKyCtIY3RVxhTaxFfxm9dYiu.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "689615f49c97564539a33280",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1307322,
+        "known_for_department": "Acting",
+        "name": "조한선",
+        "original_name": "조한선",
+        "popularity": 0.6567,
+        "profile_path": "/pO08oBXmnQCCOrHLoRZKOcTWs1s.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6896160d38bf272bf2a34224",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2056948,
+        "known_for_department": "Acting",
+        "name": "정형석",
+        "original_name": "Jung Hyung-suk",
+        "popularity": 0.3601,
+        "profile_path": "/lWtnwuJM5Xp8MTdtWCYlOG5TxEX.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "6896161f678ee19c069228f4",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1190567,
+        "known_for_department": "Acting",
+        "name": "전수지",
+        "original_name": "전수지",
+        "popularity": 1.1922,
+        "profile_path": "/rq3IzuuQk0j9FgbHNvbpkrwm9m4.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "689616239c97564539a33283",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5185519,
+        "known_for_department": "Writing",
+        "name": "이윤창",
+        "original_name": "이윤창",
+        "popularity": 0.0538,
+        "profile_path": "/dgAPlU2G6PlIgaec52Fekfi0Zz7.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "68961639027bac1de91e9889",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2313022,
+        "known_for_department": "Directing",
+        "name": "필감성",
+        "original_name": "필감성",
+        "popularity": 0.3445,
+        "profile_path": "/k1yiAZeWUt6hKbDBnremiWsNb67.jpg",
+        "credit_id": "668cb9b3a9c782a83307feae",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5185519,
+        "known_for_department": "Writing",
+        "name": "이윤창",
+        "original_name": "이윤창",
+        "popularity": 0.0538,
+        "profile_path": "/dgAPlU2G6PlIgaec52Fekfi0Zz7.jpg",
+        "credit_id": "678a76f35e0fbbe3e9ad4ebe",
+        "department": "Writing",
+        "job": "Comic Book"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2313022,
+        "known_for_department": "Directing",
+        "name": "필감성",
+        "original_name": "필감성",
+        "popularity": 0.3445,
+        "profile_path": "/k1yiAZeWUt6hKbDBnremiWsNb67.jpg",
+        "credit_id": "6896167d108e2afe947f72a4",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1299507,
+        "known_for_department": "Sound",
+        "name": "김태성",
+        "original_name": "김태성",
+        "popularity": 0.9715,
+        "profile_path": "/xhgqPP53RXquNeqcZA3CcfhZsn9.jpg",
+        "credit_id": "68961686161d66898e99ae9a",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Sitges Film Festival",
+            "release_date": "2025-10-12T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HK",
+        "release_dates": [
+          {
+            "certification": "IIA",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ID",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-07-30T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PH",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "NC16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TH",
+        "release_dates": [
+          {
+            "certification": "13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-09-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "NR",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-08T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "VN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2025-08-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+# Python 3.7+ 필요
+
+# TMDB API 사용
+requests>=2.31.0
+python-dotenv>=1.0.0
